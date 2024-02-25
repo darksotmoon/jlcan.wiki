@@ -73,3 +73,63 @@ Broadcast Messages
 ### 0xE8 Constant
 
 ### 0xFA Empty
+
+### 0x116 Empty
+
+### 0x121 Unknown
+
+### 0x122 Unknown
+
+### 0x125 Unknown
+
+### 0x127 Temperatures
+
+### 0x128 Unknown
+
+### 0x129 Unknown
+
+### 0x12B Unknown
+
+### 0x12D Constant
+
+### 0x12E Constant
+
+### 0x133 Constant
+
+### 0x137 Unknown
+
+### 0x13D Unknown
+
+### 0x13F Unknown
+
+### 0x143 Constant
+
+### 0x14D Unknown
+
+### 0x14E Unknown
+
+### 0x155 Empty
+
+### 0x157 Unknown
+
+### 0x159 Empty
+
+### 0x15B Unknown
+
+### 0x1C0 Constant
+
+### 0x1C8 Constant
+
+### 0x1CE Unknown
+
+### 0x1D0 Unknown
+
+### 0x1D4 Constant
+
+### 0x1E9 Unknown
+
+### 0x1EB Constant
+
+### 0x1F6 Unknown
+
+### 0x1F7 Unknown
