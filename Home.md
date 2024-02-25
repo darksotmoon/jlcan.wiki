@@ -71,3 +71,5 @@ Broadcast Messages
 ### 0xDD Unknown
 
 ### 0xE8 Constant
+
+### 0xFA Empty
