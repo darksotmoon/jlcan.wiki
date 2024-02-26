@@ -4,4 +4,4 @@ Broadcast Messages
 
 ### 0x2B Accelerometer
 
-### 0x328 Media Information
+### [[0x328 Media Information|328-Media-Information]]
