@@ -1,3 +1,3 @@
 Steering Wheel Angle
 
-Steering Wheel Torque
+Steering Wheel Rate of Change
