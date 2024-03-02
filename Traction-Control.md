@@ -1,3 +1,7 @@
-TC button press suspect is 0x26F
+TC button press is 0x2D3 CAN-IHS bus
 
-Also shows up as bit 56 of 0x2D3
+`0x2D3 07 00 00 00 00 00 00 00` normal
+
+`0x2D3 07 00 00 00 00 00 00 01` TC button pressed
+
+Status in 0x26F ?
