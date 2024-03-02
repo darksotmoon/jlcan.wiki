@@ -1,0 +1,11 @@
+0x35C CAN-IHS bus contains the distance to next navigation waypoint plus flags
+
+### Distance
+
+`xx xx ?? ?? ?? ??` 
+
+distance in feet x 10
+
+### Flags
+
+`?? ?? xx ?? ?? ??` 
