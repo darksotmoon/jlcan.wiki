@@ -2,7 +2,7 @@
 | Tx Address | Rx Address | Bus | Module |
 | ---:  | ---: | :---: | :--- |
 | 0x47E | 0x47F | ? | Security Gateway |
-| 0x620 | 0x504 | CAN-IHS | BCM |
+| 0x620 | 0x504 | CAN-IHS | Body Control Module |
 | 0x740 | 0x4C0 | ? | RF hub |
 | 0x742 | 0x4C2 | ? | Instrument panel |
 | 0x743 | 0x4C3 | ? | Tire Pressure |
@@ -25,6 +25,6 @@
 | 0x7BF | 0x53F | CAN-IHS | Radio |
 | 0x7E0 | 0x7E8 | CAN-C | PCM |
 | 0x7E1 | 0x7E9 | ? | TCM |
-| 0x7E2 | 0x7EA | ? | HCP |
-| 0x7E7 | 0x7EF | ? | BPCM |
+| 0x7E2 | 0x7EA | ? | Hybrid Control Processor |
+| 0x7E7 | 0x7EF | ? | Battery Pack Control Module |
 
