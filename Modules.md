@@ -23,7 +23,7 @@
 | 0x792 | 0x512 | CAN-IHS | Unknown |
 | 0x794 | 0x514 | CAN-IHS | Central Vision Processing |
 | 0x799 | 0x519 | CAN-IHS | Right blind spot |
-| 0x7AB | 0x52A | CAN-C | Assistance / telematics |
+| 0x7AB | 0x52B | CAN-C | Assistance / telematics |
 | 0x7BC | 0x53C | CAN-C | Integrated Center Stack |
 | 0x7BE | 0x53E | CAN-IHS | Amplifier |
 | 0x7BF | 0x53F | CAN-IHS | Radio |
