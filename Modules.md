@@ -27,8 +27,8 @@
 | 0x7BC | 0x53C | CAN-C | Integrated Center Stack |
 | 0x7BE | 0x53E | CAN-IHS | Amplifier |
 | 0x7BF | 0x53F | CAN-IHS | Radio |
-| 0x7E0 | 0x7E8 | CAN-C | PCM |
-| 0x7E1 | 0x7E9 | CAN-C | TCM |
-| 0x7E2 | 0x7EA | CAN-C | Hybrid Control Processor |
-| 0x7E7 | 0x7EF | ? | Battery Pack Control Module |
+| 0x7E8 | 0x7E0 | CAN-C | PCM |
+| 0x7E9 | 0x7E1 | CAN-C | TCM |
+| 0x7EA | 0x7E2 | CAN-C | Hybrid Control Processor |
+| 0x7EF | 0x7E7 | ? | Battery Pack Control Module |
 
